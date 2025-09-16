@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>下载中心 - 车帮主</title>
+    <meta name="description" content="下载车帮主APP，支持iOS和Android平台，随时随地守护您的爱车安全。">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="车帮主" class="logo-img">
+                <span>车帮主</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="/" class="nav-link">首页</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/features" class="nav-link">产品功能</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/download" class="nav-link active">下载中心</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/contact" class="nav-link">联系我们</a>
+                </li>
+            </ul>
+            
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面标题区域 -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">下载中心</h1>
+            <p class="page-subtitle">支持iOS和Android平台，随时随地守护您的爱车</p>
+        </div>
+    </section>
+
+    <!-- 下载区域 -->
+    <section class="download-section">
+        <div class="container">
+            <div class="download-content">
+                <div class="download-info">
+                    <h2 class="download-title">立即下载车帮主</h2>
+                    <p class="download-description">
+                        车帮主APP现已上架各大应用商店，支持iOS 12.0+和Android 6.0+系统。
+                        下载安装后即可享受智能车联网服务，让您的爱车更安全、更智能。
+                    </p>
+                    
+                    <div class="download-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">6000万+</div>
+                            <div class="stat-label">用户下载</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">4.8</div>
+                            <div class="stat-label">用户评分</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">实用功能</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="download-buttons">
+                    <a href="#" class="download-btn ios-btn">
+                        <div class="btn-icon">
+                            <i class="fab fa-apple"></i>
+                        </div>
+                        <div class="btn-content">
+                            <div class="btn-label">下载到</div>
+                            <div class="btn-platform">App Store</div>
+                        </div>
+                    </a>
+                    
+                    <a href="#" class="download-btn android-btn">
+                        <div class="btn-icon">
+                            <i class="fab fa-google-play"></i>
+                        </div>
+                        <div class="btn-content">
+                            <div class="btn-label">下载到</div>
+                            <div class="btn-platform">Google Play</div>
+                        </div>
+                    </a>
+                    
+                    <div class="qr-download">
+                        <div class="qr-code">
+                            <div class="qr-placeholder">
+                                <i class="fas fa-qrcode"></i>
+                            </div>
+                            <p>扫码下载</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 系统要求区域 -->
+    <section class="system-requirements">
+        <div class="container">
+            <h2 class="section-title">系统要求</h2>
+            <div class="requirements-grid">
+                <div class="requirement-card ios">
+                    <div class="card-header">
+                        <i class="fab fa-apple"></i>
+                        <h3>iOS版本</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="requirement-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <div>
+                                <h4>系统版本</h4>
+                                <p>iOS 12.0 或更高版本</p>
+                            </div>
+                        </div>
+                        <div class="requirement-item">
+                            <i class="fas fa-memory"></i>
+                            <div>
+                                <h4>存储空间</h4>
+                                <p>至少需要 100MB 可用空间</p>
+                            </div>
+                        </div>
+                        <div class="requirement-item">
+                            <i class="fas fa-wifi"></i>
+                            <div>
+                                <h4>网络要求</h4>
+                                <p>需要网络连接以使用所有功能</p>
+                            </div>
+                        </div>
+                        <div class="requirement-item">
+                            <i class="fas fa-location-arrow"></i>
+                            <div>
+                                <h4>定位服务</h4>
+                                <p>需要开启定位服务权限</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="requirement-card android">
+                    <div class="card-header">
+                        <i class="fab fa-android"></i>
+                        <h3>Android版本</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="requirement-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <div>
+                                <h4>系统版本</h4>
+                                <p>Android 6.0 或更高版本</p>
+                            </div>
+                        </div>
+                        <div class="requirement-item">
+                            <i class="fas fa-memory"></i>
+                            <div>
+                                <h4>存储空间</h4>
+                                <p>至少需要 100MB 可用空间</p>
+                            </div>
+                        </div>
+                        <div class="requirement-item">
+                            <i class="fas fa-wifi"></i>
+                            <div>
+                                <h4>网络要求</h4>
+                                <p>需要网络连接以使用所有功能</p>
+                            </div>
+                        </div>
+                        <div class="requirement-item">
+                            <i class="fas fa-location-arrow"></i>
+                            <div>
+                                <h4>定位服务</h4>
+                                <p>需要开启定位服务权限</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 安装指南区域 -->
+    <section class="install-guide">
+        <div class="container">
+            <h2 class="section-title">安装指南</h2>
+            <div class="guide-steps">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>下载应用</h3>
+                        <p>点击上方下载按钮，跳转到应用商店下载车帮主APP</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>安装应用</h3>
+                        <p>下载完成后，按照提示安装应用到您的设备</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>注册账号</h3>
+                        <p>打开应用，使用手机号注册账号并完成实名认证</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>绑定车辆</h3>
+                        <p>添加您的车辆信息，开始享受智能车联网服务</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常见问题区域 -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">常见问题</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>车帮主APP是免费的吗？</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>车帮主APP基础功能完全免费，包括车辆定位、轨迹查看、防盗提醒等。部分高级功能可能需要付费订阅。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>如何绑定我的车辆？</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>在APP中添加车辆信息，输入车牌号、车型等信息，系统会自动识别并绑定您的车辆。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>定位精度如何？</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>车帮主采用GPS+北斗双模定位技术，定位精度可达3米以内，能够满足日常使用需求。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>数据安全有保障吗？</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>我们采用银行级加密技术保护用户数据，所有数据传输都经过加密处理，确保用户隐私安全。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="车帮主" class="logo-img">
+                    <span>车帮主</span>
+                </div>
+                <p class="footer-slogan">有车帮主，车更安全</p>
+                <div class="footer-links">
+                    <a href="/">首页</a>
+                    <a href="/features">产品功能</a>
+                    <a href="/download">下载中心</a>
+                    <a href="/contact">联系我们</a>
+                </div>
+                <p class="footer-copyright">
+                    © 2024 车帮主. 保留所有权利.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

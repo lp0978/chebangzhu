@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品功能 - 车帮主</title>
+    <meta name="description" content="车帮主三大核心功能：导航找车、行驶轨迹、防盗提醒，为车主提供全方位的智能车联网服务。">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="车帮主" class="logo-img">
+                <span>车帮主</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="/" class="nav-link">首页</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/features" class="nav-link active">产品功能</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/download" class="nav-link">下载中心</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/contact" class="nav-link">联系我们</a>
+                </li>
+            </ul>
+            
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面标题区域 -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">产品功能</h1>
+            <p class="page-subtitle">三大核心功能，守护您的每一次出行</p>
+        </div>
+    </section>
+
+    <!-- 功能详情区域 -->
+    <section class="feature-details">
+        <div class="container">
+            <!-- 导航找车功能 -->
+            <div class="feature-detail">
+                <div class="feature-content">
+                    <div class="feature-text">
+                        <h2 class="feature-title">导航找车</h2>
+                        <p class="feature-description">车辆位置实时定位，助您找车无忧</p>
+                        <div class="feature-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>实时GPS定位</h4>
+                                    <p>精准定位车辆位置，误差不超过3米</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-route"></i>
+                                <div>
+                                    <h4>精准导航指引</h4>
+                                    <p>一键导航到车辆位置，支持多种导航软件</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-parking"></i>
+                                <div>
+                                    <h4>停车场找车</h4>
+                                    <p>大型停车场内快速定位，节省找车时间</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <div>
+                                    <h4>一键导航到车</h4>
+                                    <p>手机APP一键启动导航，简单便捷</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>导航找车界面</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 行驶轨迹功能 -->
+            <div class="feature-detail reverse">
+                <div class="feature-content">
+                    <div class="feature-text">
+                        <h2 class="feature-title">行驶轨迹</h2>
+                        <p class="feature-description">历史行程轨迹可回放查看</p>
+                        <div class="feature-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-history"></i>
+                                <div>
+                                    <h4>行程轨迹记录</h4>
+                                    <p>自动记录每次出行路线，数据永久保存</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-play-circle"></i>
+                                <div>
+                                    <h4>历史路线回放</h4>
+                                    <p>支持轨迹回放，查看历史行驶路径</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-chart-bar"></i>
+                                <div>
+                                    <h4>行驶数据分析</h4>
+                                    <p>分析行驶速度、里程、时间等数据</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-file-alt"></i>
+                                <div>
+                                    <h4>行程统计报告</h4>
+                                    <p>生成详细的行程统计报告</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-route"></i>
+                            <p>行驶轨迹界面</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 防盗提醒功能 -->
+            <div class="feature-detail">
+                <div class="feature-content">
+                    <div class="feature-text">
+                        <h2 class="feature-title">防盗提醒</h2>
+                        <p class="feature-description">车辆启停后，手机实时接收车辆动态通知</p>
+                        <div class="feature-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-power-off"></i>
+                                <div>
+                                    <h4>车辆启动提醒</h4>
+                                    <p>车辆启动时立即推送通知到手机</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <div>
+                                    <h4>异常震动报警</h4>
+                                    <p>检测到异常震动时立即报警</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <div>
+                                    <h4>非法进入警告</h4>
+                                    <p>检测到非法进入时发送警告通知</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-eye"></i>
+                                <div>
+                                    <h4>实时安全监控</h4>
+                                    <p>24小时不间断监控车辆安全状态</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-shield-alt"></i>
+                            <p>防盗提醒界面</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 技术优势区域 -->
+    <section class="tech-advantages">
+        <div class="container">
+            <h2 class="section-title">技术优势</h2>
+            <div class="advantages-grid">
+                <div class="advantage-item">
+                    <i class="fas fa-satellite"></i>
+                    <h3>高精度定位</h3>
+                    <p>采用GPS+北斗双模定位，精度可达3米以内</p>
+                </div>
+                <div class="advantage-item">
+                    <i class="fas fa-cloud"></i>
+                    <h3>云端存储</h3>
+                    <p>数据云端存储，永不丢失，随时随地查看</p>
+                </div>
+                <div class="advantage-item">
+                    <i class="fas fa-lock"></i>
+                    <h3>数据安全</h3>
+                    <p>采用银行级加密技术，保护用户隐私安全</p>
+                </div>
+                <div class="advantage-item">
+                    <i class="fas fa-bolt"></i>
+                    <h3>实时响应</h3>
+                    <p>毫秒级响应速度，实时推送车辆状态</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="车帮主" class="logo-img">
+                    <span>车帮主</span>
+                </div>
+                <p class="footer-slogan">有车帮主，车更安全</p>
+                <div class="footer-links">
+                    <a href="/">首页</a>
+                    <a href="/features">产品功能</a>
+                    <a href="/download">下载中心</a>
+                    <a href="/contact">联系我们</a>
+                </div>
+                <p class="footer-copyright">
+                    © 2024 车帮主. 保留所有权利.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

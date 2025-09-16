@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - 车帮主</title>
+    <meta name="description" content="联系车帮主客服团队，获取产品支持、合作咨询或技术支持。我们随时为您服务。">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="车帮主" class="logo-img">
+                <span>车帮主</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="/" class="nav-link">首页</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/features" class="nav-link">产品功能</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/download" class="nav-link">下载中心</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/contact" class="nav-link active">联系我们</a>
+                </li>
+            </ul>
+            
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面标题区域 -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">联系我们</h1>
+            <p class="page-subtitle">有任何问题或合作需求，欢迎与我们联系</p>
+        </div>
+    </section>
+
+    <!-- 联系方式区域 -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>客服热线</h3>
+                    <p class="contact-detail">18924643715</p>
+                    <p class="contact-time">服务时间：9:00-21:00</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>邮箱地址</h3>
+                    <p class="contact-detail">service@chebangzhu.com</p>
+                    <p class="contact-time">24小时内回复</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>公司地址</h3>
+                    <p class="contact-detail">广东省深圳市南山区高新南七道国家工程实验室大楼 A 座 1301</p>
+                    <p class="contact-time">工作日 9:00-18:00</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>在线客服</h3>
+                    <p class="contact-detail">7×24小时在线</p>
+                    <p class="contact-time">即时响应</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <h3>客服二维码</h3>
+                    <p class="contact-detail">微信扫码添加客服</p>
+                    <div style="margin-top:10px;">
+                        <img src="{{ url_for('static', filename='images/customer-service-qr.png') }}" alt="客服二维码" style="width:160px;height:160px;border-radius:12px;border:1px solid #e5e7eb;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系表单区域 -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>发送消息</h2>
+                    <p>请填写以下表单，我们会尽快与您联系</p>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">姓名 *</label>
+                            <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">邮箱 *</label>
+                            <input type="email" id="email" name="email" placeholder="请输入您的邮箱" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">联系电话</label>
+                            <input type="tel" id="phone" name="phone" placeholder="请输入您的联系电话">
+                        </div>
+                        <div class="form-group">
+                            <label for="company">公司名称</label>
+                            <input type="text" id="company" name="company" placeholder="请输入您的公司名称">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">主题</label>
+                        <select id="subject" name="subject">
+                            <option value="">请选择咨询主题</option>
+                            <option value="product">产品咨询</option>
+                            <option value="technical">技术支持</option>
+                            <option value="cooperation">合作洽谈</option>
+                            <option value="feedback">意见反馈</option>
+                            <option value="other">其他</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">留言内容 *</label>
+                        <textarea id="message" name="message" placeholder="请详细描述您的问题或需求..." rows="6" required></textarea>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <span class="checkmark"></span>
+                            我已阅读并同意<a href="#" class="privacy-link">隐私政策</a>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        发送消息
+                    </button>
+                </form>
+                <div class="qr-box" style="margin-top:20px;text-align:center;">
+                    <img src="{{ url_for('static', filename='images/customer-service-qr.png') }}" alt="客服二维码" style="width:200px;height:200px;border-radius:12px;border:1px solid #e5e7eb;">
+                    <p style="color:#6B7280;margin-top:8px;">扫码添加专属客服微信</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务时间区域 -->
+    <section class="service-hours">
+        <div class="container">
+            <h2 class="section-title">服务时间</h2>
+            <div class="hours-grid">
+                <div class="hours-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>客服热线</h3>
+                    <p class="hours-time">周一至周日</p>
+                    <p class="hours-detail">9:00 - 21:00（电话：18924643715）</p>
+                </div>
+                
+                <div class="hours-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>邮件支持</h3>
+                    <p class="hours-time">7×24小时</p>
+                    <p class="hours-detail">24小时内回复</p>
+                </div>
+                
+                <div class="hours-card">
+                    <i class="fas fa-comments"></i>
+                    <h3>在线客服</h3>
+                    <p class="hours-time">7×24小时</p>
+                    <p class="hours-detail">即时响应</p>
+                </div>
+                
+                <div class="hours-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>技术支持</h3>
+                    <p class="hours-time">周一至周五</p>
+                    <p class="hours-detail">9:00 - 18:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常见问题区域 -->
+    <section class="quick-faq">
+        <div class="container">
+            <h2 class="section-title">常见问题</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>如何注册车帮主账号？</h3>
+                    <p>下载车帮主APP后，使用手机号即可快速注册账号。</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>忘记密码怎么办？</h3>
+                    <p>在登录页面点击"忘记密码"，通过手机验证码重置密码。</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>如何绑定车辆？</h3>
+                    <p>在APP中添加车辆信息，输入车牌号、车型等信息即可绑定。</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>定位不准确怎么办？</h3>
+                    <p>请确保手机GPS已开启，并在空旷环境下使用以获得最佳定位效果。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="车帮主" class="logo-img">
+                    <span>车帮主</span>
+                </div>
+                <p class="footer-slogan">有车帮主，车更安全</p>
+                <div class="footer-links">
+                    <a href="/">首页</a>
+                    <a href="/features">产品功能</a>
+                    <a href="/download">下载中心</a>
+                    <a href="/contact">联系我们</a>
+                </div>
+                <p class="footer-copyright">
+                    © 2024 车帮主. 保留所有权利.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

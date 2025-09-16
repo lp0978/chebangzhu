@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>车帮主 - 有车帮主，车更安全</title>
+    <meta name="description" content="车帮主，融合智能驾舱与智能驾驶服务，专注于为车主提供安全用车服务，包含查找车辆、防盗提醒、行驶轨迹、油耗助手等20+实用功能。">
+    <meta name="keywords" content="车帮主,车辆定位,防盗提醒,行驶轨迹,智能车联网">
+    
+    <!-- 引入CSS样式文件 -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <!-- 引入Font Awesome图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo区域 -->
+            <div class="nav-logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="车帮主" class="logo-img">
+                <span>车帮主</span>
+            </div>
+            
+            <!-- 导航菜单 -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">首页</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#features" class="nav-link">产品功能</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#download" class="nav-link">立即使用</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">联系我们</a>
+                </li>
+            </ul>
+            
+            <!-- 移动端菜单按钮 -->
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首屏Banner区域 -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">有车帮主，车更安全</h1>
+                <p class="hero-subtitle">智能车联网安全服务专家</p>
+                <p class="hero-description">
+                    车帮主，融合智能驾舱与智能驾驶服务，专注于为车主提供安全用车服务，
+                    包含查找车辆、防盗提醒、行驶轨迹、油耗助手等20+实用功能。
+                    覆盖6000万车主信赖的用车场景解决方案，爱车多一分智慧，出行少一份操心。
+                </p>
+                <div class="hero-buttons">
+                    <a href="#download" class="btn btn-primary">
+                        <i class="fab fa-weixin" style="color:#07C160;"></i>
+                        立即使用
+                    </a>
+                    <a href="#features" class="btn btn-secondary">
+                        <i class="fas fa-play"></i>
+                        了解更多
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 背景动画效果 -->
+        <div class="hero-bg">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品介绍区域 -->
+    <section class="intro">
+        <div class="container">
+            <div class="intro-content">
+                <h2 class="section-title">为什么选择车帮主？</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">6000W+</div>
+                        <div class="stat-label">车主信赖</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">20+</div>
+                        <div class="stat-label">实用功能</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24</div>
+                        <div class="stat-label">小时专属客服</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">99%</div>
+                        <div class="stat-label">位置准确性</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心功能展示区域 -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">核心功能</h2>
+            <p class="section-subtitle">20+车主必备核心功能，守护您的每一次出行</p>
+            
+            <div class="features-grid">
+                <!-- 导航找车功能 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="feature-title">导航找车</h3>
+                    <p class="feature-description">车辆位置实时定位，助您找车无忧</p>
+                    <ul class="feature-list">
+                        <li>实时GPS定位</li>
+                        <li>精准导航指引</li>
+                        <li>分享位置给好友</li>
+                        <li>电子围栏预警</li>
+                    </ul>
+                </div>
+
+                <!-- 行驶轨迹功能 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3 class="feature-title">行驶轨迹</h3>
+                    <p class="feature-description">历史行程轨迹可回放查看</p>
+                    <ul class="feature-list">
+                        <li>行程轨迹记录</li>
+                        <li>历史路线回放</li>
+                        <li>行程轨迹合成</li>
+                        <li>行程统计报告</li>
+                    </ul>
+                </div>
+
+                <!-- 防盗提醒功能 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title">防盗提醒</h3>
+                    <p class="feature-description">车辆启停后，手机实时接收车辆动态通知</p>
+                    <ul class="feature-list">
+                        <li>车辆启动提醒</li>
+                        <li>车辆熄火提醒</li>
+                        <li>异常位置预警</li>
+                        <li>实时车辆位置</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 下载区域 -->
+    <section id="download" class="download">
+        <div class="container">
+            <h2 class="section-title">立即扫码使用车帮主</h2>
+                
+                <div class="qr-code" style="text-align:center;">
+                    <img src="{{ url_for('static', filename='images/chebangzhu-miniapp-qr.png') }}" alt="车帮主小程序二维码" style="width:220px;height:220px;border-radius:12px;border:1px solid #e5e7eb;">
+                    <p style="color:#E5E7EB;margin-top:10px;display:flex;align-items:center;justify-content:center;gap:8px;">
+                        <i class="fab fa-weixin" style="color:#07C160;font-size:1.2rem;"></i>
+                        微信扫一扫
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们区域 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">联系我们</h2>
+            <p class="section-subtitle">有任何问题或合作需求，欢迎与我们联系</p>
+            <div style="text-align:center;margin:20px 0 10px;">
+                <img src="{{ url_for('static', filename='images/customer-service-qr.png') }}" alt="客服二维码" style="width:200px;height:200px;border-radius:12px;border:1px solid #e5e7eb;">
+                <p style="color:#6B7280;margin:8px 0 0;">扫码添加专属人工客服</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式区域 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>客服热线</h4>
+                            <p>18924643715</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>邮箱地址</h4>
+                            <p>service@chebangzhu.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>公司地址</h4>
+                            <p>广东省深圳市南山区高新南七道国家工程实验室大楼 A 座 1301</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="您的姓名 *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="您的邮箱 *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="联系电话">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="company" name="company" placeholder="公司名称">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="您的留言 *" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        发送消息
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="车帮主" class="logo-img">
+                    <span>车帮主</span>
+                </div>
+                <p class="footer-slogan">有车帮主，车更安全</p>
+                <div class="footer-links">
+                    <a href="#features">产品功能</a>
+                    <a href="#download">立即使用</a>
+                    <a href="#contact">联系我们</a>
+                </div>
+                <p class="footer-copyright">
+                    © 2024 车帮主. 保留所有权利.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 引入JavaScript文件 -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

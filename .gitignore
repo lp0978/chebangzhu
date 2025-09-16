@@ -1,0 +1,32 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+.env
+.venv/
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 编辑器
+.vscode/
+.idea/
+
+# Mac 系统
+.DS_Store
+
+# Flask 实例
+instance/
+
+# 构建产物
+build/
+dist/
+*.egg-info/
+
+# 日志
+*.log
